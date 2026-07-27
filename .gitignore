@@ -31,3 +31,7 @@ env/
 report/page-*.jpg
 report/hi-*.jpg
 node_modules/
+
+# Tooling / skill install artifacts
+.claude/
+skills-lock.json
