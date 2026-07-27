@@ -26,3 +26,8 @@ env/
 .DS_Store
 .idea/
 .vscode/
+
+# Report render artifacts
+report/page-*.jpg
+report/hi-*.jpg
+node_modules/
